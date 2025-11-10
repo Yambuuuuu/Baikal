@@ -1,0 +1,47 @@
+а:root {
+  --font-lora: 'Lora', serif
+  --font-open-sans: 'Open Sans', sans-serif
+}
+
+* {
+  box-sizing border-box
+  font-family var(--font-open-sans)
+}
+
+body {
+  min-width 320px
+  font-style var(--font-open-sans)
+  overflow-x hidden
+}
+
+.container {
+  margin 0 auto
+  width: 100%
+  padding: 0 var(--side-padding)
+  max-width: calc(1120px + var(--side-padding) * 2)
+
+  +below(800px) {
+    padding: 0 var(--side-mobile-padding)
+  }
+}
+
+.container--mobile {
+  margin 0 auto
+  width: 100%
+  padding 16px
+}
+
+.wrapper {
+  display flex
+  flex-direction column
+  min-height 100vh
+}
+
+main {
+  flex 1
+}
+
+a {
+  text-decoration none
+  color black
+}
